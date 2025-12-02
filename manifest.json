@@ -1,0 +1,31 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "images/favicon-16x16.png",
+         "48": "images/favicon-32x32.png"
+      },
+      "default_title": "Open in Freedium"
+   },
+   "background": {
+      "service_worker": "background.js",
+      "type": "module"
+   },
+   "description": "Convert Medium articles to Freedium for ad-free reading experience",
+   "host_permissions": [ "*://*/*" ],
+   "icons": {
+      "128": "images/icon.png",
+      "16": "images/icon.png",
+      "32": "images/icon.png",
+      "48": "images/icon.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAscmYw10o/5FXzZggFN2fW6pnC3E05NgN2JuPEKseDubEZppM8AwwQKUvAx/fyjYeFLbiE5/X8l0bsJexQgWiFUU/KI9J21Ff0ySD5+DyIw93LpJLPJqmzBPL0veO0X2aMWUxmLsweWALla4PcLpk/WkR9Q0xypFG3tfZnGnac0gY33z3DvqxLQwP+z+7E6BX+G5MKc2yiqNmmxs33qk1CLKO7l+z2Nxyhy9/ihc4BZQV42k91nkg+a8xsCW/poM62E2Ouz5Sxs815qs1dgjVfXXUV23tmYbfh55ORq9jKGIZ19ZgMsTGTgJEyF19Zh57tzl53wwT7/oO5TFtk4ZzawIDAQAB",
+   "manifest_version": 3,
+   "name": "Freedium Link Converter",
+   "options_ui": {
+      "open_in_tab": false,
+      "page": "options/options.html"
+   },
+   "permissions": [ "activeTab", "tabs", "storage", "contextMenus", "notifications" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "0.1.0"
+}
