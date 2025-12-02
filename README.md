@@ -1,1 +1,1 @@
-"# Freedium-Chrome-Extention" 
+If you're unable to reach https://freedium.cfd/ due to downtime, regional restrictions, or network issues, this Chrome extension automatically redirects Medium articles to a working mirror of Freedium. This ensures you can continue reading Medium content without paywalls or interruptions — seamlessly and instantly.
